@@ -1,0 +1,15 @@
+{
+  "name": "zo-gateway-v1",
+  "version": "1.0.0",
+  "description": "Zo Gateway - Railway-hosted proxy to Zo API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
